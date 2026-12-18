@@ -68,10 +68,6 @@ My focus is to convert complex datasets into clear, actionable business insights
 - Matplotlib
 - Seaborn
 
-**R Programming**
-- Data Manipulation
-- Statistical Analysis
-- Data Visualization
 
 
 ### 🗄️ SQL & Database
@@ -85,42 +81,6 @@ My focus is to convert complex datasets into clear, actionable business insights
 - Data Extraction
 - Data Manipulation
 - Database Management
-
-
-### 🤖 Machine Learning
-
-- Machine Learning Fundamentals
-- Supervised Learning
-- Unsupervised Learning
-- Model Building & Evaluation
-
-Algorithms:
-- Linear Regression
-- Logistic Regression
-- Decision Tree
-- Random Forest
-- KNN
-- Naive Bayes
-- Support Vector Machine
-- K-Means Clustering
-
-Model Evaluation:
-- Accuracy
-- Precision
-- Recall
-- F1 Score
-
-
-### 🧠 Artificial Intelligence & Advanced Analytics
-
-- AI & Machine Learning Concepts
-- Deep Learning Fundamentals
-- Neural Networks
-- Computer Vision Basics
-- Natural Language Processing (NLP)
-- Sentiment Analysis
-- Recommendation Systems
-- Generative AI for Data Analytics
 
 
 ### 🧹 Data Preparation & Feature Engineering
