@@ -1,10 +1,10 @@
 # Hi, I'm Anjaly EM 👋
 
-## 📊 Aspiring Data Analyst | Data Science Enthusiast | Business Intelligence Developer
+## 📊 Aspiring Data Analyst 
 
-I am a **BCA graduate** and an aspiring **Data Analyst / Data Scientist** passionate about transforming raw data into meaningful insights.
+I am a **BCA graduate** and an aspiring **Data Analyst ** passionate about transforming raw data into meaningful insights.
 
-I have hands-on experience in **Data Analytics, Business Intelligence, Data Visualization, Machine Learning, and AI concepts**. I work on real-world data projects involving data cleaning, analysis, visualization, dashboards, and insight generation.
+I have hands-on experience in **Data Analytics, Business Intelligence, Data Visualization, and AI concepts**. I work on real-world data projects involving data cleaning, analysis, visualization, dashboards, and insight generation.
 
 My focus is to convert complex datasets into clear, actionable business insights using modern data tools and analytical techniques.
 
